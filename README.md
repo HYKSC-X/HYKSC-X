@@ -127,9 +127,7 @@ HYKSC-X，渗透测试安服工程师。由开发转网安，熟悉从代码到�
 
 **自研小工具（Python）**：信息收集 · 复测记录整理 · 报告模板生成
 
-## 数据
-
-<p><img src="https://raw.githubusercontent.com/HYKSC-X/HYKSC-X/output/metrics.svg" width="100%" alt="GitHub metrics" /></p>
+## 贡献图
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HYKSC-X/HYKSC-X/output/snake-dark.svg" />
